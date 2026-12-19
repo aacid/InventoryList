@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: InventoryList
+## Author: aacid
+## Notes: Search and organize carried items by stack.
+## Version: 1.3.4
+## SavedVariablesPerCharacter: InventoryListDB
+
+InventoryList.lua
