@@ -1,4 +1,18 @@
-# InventoryList
+<img src="Media/Logo.png" width="112" alt="InventoryList backpack with a three-row list">
+
+# InventoryList for WoW Forever
+
+See every stack in your bags as a row in one searchable list. Sort by vendor
+value before a trip to the merchant, find gear by item level, or group potions
+and crafting supplies so you can find them again after your next run.
+
+## Installation
+
+Download the **InventoryList ZIP** attached to a [release](https://github.com/aacid/InventoryList/releases).
+Extract it into `World of Warcraft\_forever_\Interface\AddOns\`.
+Check that `InventoryList\InventoryList.toc` sits directly inside AddOns.
+
+## Getting started
 
 Restart Forever and enable InventoryList on the character selection screen.
 Open your bags or type /il. Drag the title to move the window.
